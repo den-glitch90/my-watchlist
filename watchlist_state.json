@@ -2,11 +2,11 @@
   "NVDA": {
     "type": "stock",
     "price": 150.49,
-    "one_yr_return": NaN,
-    "fetched_at": "2026-11-28T01:03",
+    "one_yr_return": -0.14773704933604376,
+    "fetched_at": "2026-11-28T15:00",
     "revenue_growth_pct": 1.032,
     "profit_margin_pct": 0.62535,
-    "pe_ratio": 16.16434,
+    "pe_ratio": 16.04371,
     "free_cash_flow": 99241377792,
     "total_debt": 38148001792,
     "total_cash": 97731002368,
@@ -15,8 +15,8 @@
   "AMD": {
     "type": "stock",
     "price": 424.54,
-    "one_yr_return": NaN,
-    "fetched_at": "2026-11-28T01:03",
+    "one_yr_return": 0.9516389046443874,
+    "fetched_at": "2026-11-28T15:00",
     "revenue_growth_pct": 0.447,
     "profit_margin_pct": 0.16769,
     "pe_ratio": 90.713684,
@@ -28,8 +28,8 @@
   "INTC": {
     "type": "stock",
     "price": 57.4,
-    "one_yr_return": NaN,
-    "fetched_at": "2026-11-28T01:03",
+    "one_yr_return": 0.41518736643034543,
+    "fetched_at": "2026-11-28T15:00",
     "revenue_growth_pct": 0.209,
     "profit_margin_pct": -0.20089,
     "pe_ratio": null,
@@ -41,8 +41,8 @@
   "VOO": {
     "type": "etf",
     "price": 669.79,
-    "one_yr_return": NaN,
-    "fetched_at": "2026-11-28T01:03",
+    "one_yr_return": 0.0781266179750532,
+    "fetched_at": "2026-11-28T15:00",
     "expense_ratio": 0.03,
     "dividend_yield": 0.0107,
     "total_assets": 1735726989312
@@ -50,8 +50,8 @@
   "QQQ": {
     "type": "etf",
     "price": 650.99,
-    "one_yr_return": NaN,
-    "fetched_at": "2026-11-28T01:03",
+    "one_yr_return": 0.05619495632155134,
+    "fetched_at": "2026-11-28T15:00",
     "expense_ratio": 0.18,
     "dividend_yield": 0.0045,
     "total_assets": 463833595904
@@ -59,8 +59,8 @@
   "SMH": {
     "type": "etf",
     "price": 440.06,
-    "one_yr_return": NaN,
-    "fetched_at": "2026-11-28T01:03",
+    "one_yr_return": 0.2530636867267354,
+    "fetched_at": "2026-11-28T15:00",
     "expense_ratio": 0.35,
     "dividend_yield": 0.0021,
     "total_assets": 66438197248
@@ -68,11 +68,11 @@
   "CRDO": {
     "type": "stock",
     "price": 115.57,
-    "one_yr_return": NaN,
-    "fetched_at": "2026-11-28T01:03",
+    "one_yr_return": -0.3492680420998224,
+    "fetched_at": "2026-11-28T15:00",
     "revenue_growth_pct": 1.147,
     "profit_margin_pct": 0.33833,
-    "pe_ratio": 40.98227,
+    "pe_ratio": 37.891804,
     "free_cash_flow": 248290880,
     "total_debt": 26205000,
     "total_cash": 764257984,
@@ -81,8 +81,8 @@
   "ASTS": {
     "type": "stock",
     "price": 26.85,
-    "one_yr_return": NaN,
-    "fetched_at": "2026-11-28T01:03",
+    "one_yr_return": -0.5222419925806175,
+    "fetched_at": "2026-11-28T15:00",
     "revenue_growth_pct": 1.871,
     "profit_margin_pct": 0.0,
     "pe_ratio": null,
@@ -94,8 +94,8 @@
   "SOUN": {
     "type": "stock",
     "price": 2.78,
-    "one_yr_return": NaN,
-    "fetched_at": "2026-11-28T01:03",
+    "one_yr_return": -0.7692946118351693,
+    "fetched_at": "2026-11-28T15:00",
     "revenue_growth_pct": 0.485,
     "profit_margin_pct": -0.32923,
     "pe_ratio": null,
